@@ -12,7 +12,9 @@ namespace NumerosAleatorios
         {
             const int a = 5;
             const int c = 3;
-            const int m =12;
+            const int m =16;
+
+            //Con 12 se acerca mas a 5 es 4.5
 
             x = (a * x + c) % m;
             return x;
